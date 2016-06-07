@@ -1,5 +1,7 @@
 Superior markup language. Port of the Texy! project to Java. See http://texy.info/en/
 
+The wiki content is broken, as Google Code dumped all projects. Damn Google!
+
 # JTexy - Port of the Texy! project to Java
 
 **Texy!** is a text tool written in PHP that translates a natural text markup mixed with HTML into a valid (X)HTML code.
