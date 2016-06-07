@@ -49,19 +49,19 @@ Looks like yet-another-wiki-markup, but (J)Texy can do much more - [see here](ht
 
 ## Features
 
-   * Natural syntax, really easy to learn, see here: http://texy.info/en/syntax
-   *  All the usual:
-       *  Headings, links, lists, images, horizontal lines
-       *  Strong, emphasis, lower & upper index, strike, citation, inline code, acronyms
-       *  Images support description, alternative text, onmouseover
-    * Tables, allowing syntax inside cells, header cells, spanning cells
-    * All constructs support CSS class definition, ID definition, alignment where available
-    * Code blocks (optional syntax higlighting by SyntaxHighlighter)
-    * Support for nested blocks of various types
-    * Typography improvements (dashes, non-breaking spaces, ellipsis, quotes, arrows,...)
-    * Supports text mixed with HTML
-       *  Fixes the HTML to be valid
-    * Auto-generated document header and TOC available through API
+* Natural syntax, really easy to learn, see here: http://texy.info/en/syntax
+*  All the usual:
+    *  Headings, links, lists, images, horizontal lines
+    *  Strong, emphasis, lower & upper index, strike, citation, inline code, acronyms
+    *  Images support description, alternative text, onmouseover
+ * Tables, allowing syntax inside cells, header cells, spanning cells
+ * All constructs support CSS class definition, ID definition, alignment where available
+ * Code blocks (optional syntax higlighting by SyntaxHighlighter)
+ * Support for nested blocks of various types
+ * Typography improvements (dashes, non-breaking spaces, ellipsis, quotes, arrows,...)
+ * Supports text mixed with HTML
+    *  Fixes the HTML to be valid
+ * Auto-generated document header and TOC available through API
 
 ## Differences from Texy!
 
