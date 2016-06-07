@@ -92,11 +92,16 @@ See [Wikipedia comparison](https://en.wikipedia.org/wiki/Comparison_of_document_
 
 <wiki:gadget url="http://www.ohloh.net/p/323685/widgets/project_basic_stats.xml" height="220" border="1"/>
 
-Implementation progress
+## Implementation progress
 
-Uncommented are done. Numbers in parens denote expected priority.
+* Uncommented are done.
+* Numbers in parens denote expected priority.
 
-``` // line parsing (8)//module = this.scriptModule = new ScriptModule(); (1)//module = this.htmlModule = new HtmlModule(); module = this.imageModule = new ImageModule(); this.registerModule( module ); module = this.phraseModule = new PhraseModule(); this.registerModule( module ); module = this.linkModule = new LinkModule(); this.registerModule( module ); (9)//module = this.emoticonModule = new EmoticonModule(); this.registerModule( module );
+```
+// line parsing
+(8)//module = this.scriptModule = new ScriptModule();
+(1)//module = this.htmlModule = new HtmlModule(); module = this.imageModule = new ImageModule(); this.registerModule( module ); module = this.phraseModule = new PhraseModule(); this.registerModule( module ); module = this.linkModule = new LinkModule(); this.registerModule( module );
+(9)//module = this.emoticonModule = new EmoticonModule(); this.registerModule( module );
 
 // block parsing
 module = this.paragraphModule = new ParagraphModule();      this.registerModule( module );
@@ -112,29 +117,50 @@ module = this.listModule = new ListModule();                this.registerModule(
 (5)//module = this.typographyModule = new TypographyModule();              // In progress.
 (7)//module = this.longWordsModule = new LongWordsModule();
 (2)//module = this.htmlOutputModule = new HtmlOutputModule();
+```
+
+## TODOs
+
+* Create a test suite
+* Support recursive constructs - either by recursive regexs or code own.
+*    Implement the rest of the modules (in the order of numbers by the list above)
+*    Profile and benchmark.
+*    Introduce some "ParsingContext" class to keep information for whole document parsing process.
+
+## Maven's `settings.xml`
+
+To run the testsuite, you need to set the `jtexy.phptexy.ts.dir` property in `settings.xml`, pointing to the `testsuite` dir:
 
 ```
-TODOs
-
-    Create a test suite
-    Support recursive constructs - either by recursive regexs or code own.
-    Implement the rest of the modules (in the order of numbers by the list above)
-    Profile and benchmark.
-    Introduce some "ParsingContext" class to keep information for whole document parsing process.
-
-Maven's settings.xml
-
-To run the testsuite, you need to set the jtexy.phptexy.ts.dir property in settings.xml, pointing to the testsuite dir:
-
-``` jtexy true c:/java/JTexy/JTexy-google/src/phptexy20/testsuite c:/java/JTexy/JTexy-google/src/test/resources/cz/dynawest/jtexy/ts c:/java/JTexy/JTexy-google/target/ts-output
+jtexy true c:/java/JTexy/JTexy-google/src/phptexy20/testsuite c:/java/JTexy/JTexy-google/src/test/resources/cz/dynawest/jtexy/ts c:/java/JTexy/JTexy-google/target/ts-output
 
   </properties>
 </profile>
-
 ```
-JTexy Maven repository
+
+
+## JTexy Maven repository
 
 To add JTexy as a maven dependency, add the repo to your pom.
 
-<project> ... <repositories> <repository> <id>jtexy-google-svn-repo</id> <snapshots> <enabled>true</enabled> </snapshots> <name>JTexy maven repo at Google Code</name> <url>http://jtexy.googlecode.com/svn/maven/</url> </repository> </repositories> ... <dependencies> <dependency> <groupId>cz.dynawest.jtexy</groupId> <artifactId>JTexy</artifactId> <version>1.0.4</version> </dependency> </dependencies> </project>
-
+```xml
+<project> 
+    ... 
+    <repositories>
+        <repository>
+            <id>jtexy-google-svn-repo</id>
+            <snapshots> <enabled>true</enabled> </snapshots>
+            <name>JTexy maven repo at Google Code</name>
+            <url>http://jtexy.googlecode.com/svn/maven/</url>
+        </repository> 
+    </repositories>
+ ... 
+    <dependencies>
+        <dependency>
+            <groupId>cz.dynawest.jtexy</groupId>
+            <artifactId>JTexy</artifactId>
+            <version>1.0.4</version>
+        </dependency>
+    </dependencies>
+</project>
+```
