@@ -76,19 +76,19 @@ See [Wikipedia comparison](https://en.wikipedia.org/wiki/Comparison_of_document_
 
 ## News log
 
-**2012-12-16:** Version 1.0.4 released. Few bugs fixed, testsuite improved.
-**2012-12-15:** Version 1.0.2 released. Few bugs fixed, testsuite improved.
-**2012-11-12:** Version 1.0.0 released!
-**2012-10-28:** TypographyModule work started.
-**2012-10-27:** LinkModule made work.
-**2012-10-23:** Testsuite rewritten and reviewed.
-**2010-01-26:** Added Java WebStart launcher. GoogleCode bug/feature needs you to download, then launch.
-**2010-01-26:** Fifth snapshot - headings-related fixes.
-**2010-01-24:** Added JTexy Sandbox - a simple desktop app to try JTexy
-**2010-01-21:** Fourth snapshot release - lists work.
-**2010-01-16:** Third snapshot release - links work.
-**2010-01-14:** Second snapshot release.
-**2010-01-12:** First snapshot release.
+**2012-12-16:** Version 1.0.4 released. Few bugs fixed, testsuite improved.  
+**2012-12-15:** Version 1.0.2 released. Few bugs fixed, testsuite improved.  
+**2012-11-12:** Version 1.0.0 released!  
+**2012-10-28:** TypographyModule work started.  
+**2012-10-27:** LinkModule made work.  
+**2012-10-23:** Testsuite rewritten and reviewed.  
+**2010-01-26:** Added Java WebStart launcher. GoogleCode bug/feature needs you to download, then launch.  
+**2010-01-26:** Fifth snapshot - headings-related fixes.  
+**2010-01-24:** Added JTexy Sandbox - a simple desktop app to try JTexy  
+**2010-01-21:** Fourth snapshot release - lists work.  
+**2010-01-16:** Third snapshot release - links work.  
+**2010-01-14:** Second snapshot release.  
+**2010-01-12:** First snapshot release.  
 
 <wiki:gadget url="http://www.ohloh.net/p/323685/widgets/project_basic_stats.xml" height="220" border="1"/>
 
